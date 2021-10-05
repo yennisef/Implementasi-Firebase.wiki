@@ -40,7 +40,7 @@ Game ini dibuat menggunakan Unity2D game engine. Fitur-fitur seperti unlock reso
 | ------ | ------ | 
 | Programming Language | C# |  
 
-# 3. Techbical Feature
+# 3. Technical Feature
 ## 3.1 Membuat Auto Collect System
 
 Pada sesi ini membuat auto collect sytem dimana ketika player meng-klik coin maka coin akan otomatis tercollect dan tersimpan kemudian ditampilkan ke interface.
