@@ -12,8 +12,9 @@ Game ini dibuat menggunakan Unity2D game engine. Fitur-fitur seperti unlock reso
 | Assets | .png | Gambar yang digunakan dalam game |  
 | ------ | ------ | ------ | 
 | Code Script | .cs | Script pada game |  
-#2.5 Technical Code
-#2.5.1 Technical Spec
+
+# 2.5 Technical Code
+2.5.1 Technical Spec
 | Platform | Android Mobile |  
 | ------ | ------ | 
 | Programming Language | C# |  
