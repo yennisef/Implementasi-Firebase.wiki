@@ -89,9 +89,9 @@ Solusi yang digunakan adalah membuat UI Achievement dengan menggunakan Rect-Tran
 
 # 4. Technical Design 
 - 4.1 class diagram
-terlampir
+https://drive.google.com/file/d/1h4aK0GIQDYvOblUGDGU-k6sX1-9dpoHH/view?usp=sharing
 - 4.2 activity diagram
-terlampir
+https://drive.google.com/file/d/1OkPVoYKDu_j2DyaWrO5KHrlN9EpJGSt1/view?usp=sharing
 
 # 5. Reusable Codes
 - 	GameManager.cs: digunakan untuk mengatur UI, generate auto collect system, generate incremental tap, generate upgrade level, unlock resources
